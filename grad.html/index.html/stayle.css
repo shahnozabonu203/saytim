@@ -172,9 +172,19 @@ position: relative;
 
 .order_select select {
 appearance: none;
--webkit-animation: none;
+-webkit-appearance: none;
 cursor: pointer;
 }
+
+
+
+
+
+
+
+
+
+
 
 .order_select::after {
 /* content: ;     */
