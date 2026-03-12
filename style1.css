@@ -1,0 +1,14 @@
+.box{
+background-image: url(123.jpg);
+height: 1000px;
+background-repeat: no-repeat;
+background-size: auto;
+background-position:center ;
+}
+.box img{
+opacity: 0.5;
+height: 500px;
+border: 5px solid red;
+padding: 15px;
+border-radius: 10px;
+}

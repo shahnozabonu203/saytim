@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Document</title>
+</head>
+
+<body id="BD">
+    <input type="text" id="inp">
+    <button onclick="bajar()">Generate</button>
+
+    <script>
+        function bajar() {
+
+            let wrapper = document.createElement('div')
+            wrapper.style.display = "flex"
+            wrapper.style.alignItems = "center"
+            wrapper.style.gap = "10px"
+
+            let h1Tegi = document.createElement('h1')
+            h1Tegi.textContent = document.getElementById('inp').value
+            h1Tegi.style.margin = "0"
+
+            let deleteBtn = document.createElement('button')
+            deleteBtn.textContent = "Delete"
+
+            deleteBtn.onclick = function () {
+                wrapper.remove()
+            }
+
+            wrapper.appendChild(h1Tegi)
+            wrapper.appendChild(deleteBtn)
+
+            document.getElementById('BD').appendChild(wrapper)
+        }
+    </script>
+</body>
+</html>
